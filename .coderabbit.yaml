@@ -1,0 +1,6 @@
+version: 3
+inheritance: true
+reviews:
+  behavior:
+    path_filters:
+      - '!sites/**/*.channels.xml'
